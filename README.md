@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 11 |
+| 10 | 12 |
 
 ---
 
@@ -15,6 +15,7 @@
 - [brute force](#brute-force) (4)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [data structures](#data-structures) (1)
+- [games](#games) (1)
 - [graph matchings](#graph-matchings) (1)
 - [greedy](#greedy) (3)
 - [implementation](#implementation) (3)
@@ -46,6 +47,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2021A | [Meaning Mean](https://codeforces.com/contest/2021/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/AkashPawar-09/Codeforces/blob/HEAD/2021/A%20-%20Meaning%20Mean/solution.cpp) |
+
+### games
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/AkashPawar-09/Codeforces/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 
 ### graph matchings
 
